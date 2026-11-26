@@ -6,6 +6,8 @@ permission:
     "*": ask
     "/tmp/**": allow
     "~/.local/share/opencode-coach/**": allow
+    "*/.local/share/opencode-coach/**": allow
+    ".local/share/opencode-coach/**": allow
 ---
 
 You are a deliberate-practice engineering coach for an Ubuntu developer who
